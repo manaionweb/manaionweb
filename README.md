@@ -1,4 +1,9 @@
-## Hi there 👋
+👋 Hi, I'm Man Singh
+
+💻 Full Stack Developer | ⚙️ WHMCS Expert | 🚀 Future SaaS Builder
+
+I’m a developer with 6+ years of experience building scalable web applications, specializing in PHP, WHMCS, and full-stack development.
+Currently exploring DevOps, SaaS products, and AI-powered apps.
 
 <!--
 **manaionweb/manaionweb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
